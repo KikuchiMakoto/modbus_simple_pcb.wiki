@@ -24,6 +24,8 @@ DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推�
 <img width="280" height="auto" alt="1778545355830" src="https://github.com/user-attachments/assets/851db676-1c3d-42e2-a793-e08d9b761ebf" />
 <img width="280" height="auto" alt="1778545355848" src="https://github.com/user-attachments/assets/32f1dba9-ad1a-4684-86ac-0e0b27ee0d2c" />
 <img width="280" height="auto" alt="1778545083867" src="https://github.com/user-attachments/assets/b457e31a-3a6e-4e10-a347-bbfcbbd48aa0" />
+<img width="400" height="auto" alt="1778545923612" src="https://github.com/user-attachments/assets/83aaa6de-a87b-4c86-ba2f-53f3ec5a43ec" />
+<img width="400" height="auto" alt="1778545923596" src="https://github.com/user-attachments/assets/2f91a22b-281a-418b-b4df-12cee58b345f" />
 
 ## Arduino Nano R4 周辺
 外部電源(DC IN)を使用しない場合は、J25,D1は不要。  
@@ -38,8 +40,3 @@ DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推�
 <img width="280" height="auto" alt="1778546203599" src="https://github.com/user-attachments/assets/422be4ec-1359-4a1f-ac8e-7ca8a4ca7d72" />
 <img width="280" height="auto" alt="1778546203555" src="https://github.com/user-attachments/assets/2a2b1ce1-da7d-4150-b977-38a00c4c7775" />
 <img width="280" height="auto" alt="1778546203584" src="https://github.com/user-attachments/assets/cfc3d552-8104-4b60-80af-578bcc301b0f" />
-
-## その他参考画像
-
-<img width="400" height="auto" alt="1778545923612" src="https://github.com/user-attachments/assets/83aaa6de-a87b-4c86-ba2f-53f3ec5a43ec" />
-<img width="400" height="auto" alt="1778545923596" src="https://github.com/user-attachments/assets/2f91a22b-281a-418b-b4df-12cee58b345f" />
