@@ -32,6 +32,13 @@ DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推�
 
 <img width="auto" alt="1778545923632" src="https://github.com/user-attachments/assets/9e977b46-ebe0-46a2-a8fb-015fe51a71b2" />
 
+## 極性のあるパーツ
+コンデンサ(C1/C2/C42)とLED(D8)とダイオード(D1)には極性があります。要注意。  
+
+<img width="280" height="auto" alt="1778546203599" src="https://github.com/user-attachments/assets/422be4ec-1359-4a1f-ac8e-7ca8a4ca7d72" />
+<img width="280" height="auto" alt="1778546203555" src="https://github.com/user-attachments/assets/2a2b1ce1-da7d-4150-b977-38a00c4c7775" />
+<img width="280" height="auto" alt="1778546203584" src="https://github.com/user-attachments/assets/cfc3d552-8104-4b60-80af-578bcc301b0f" />
+
 ## その他参考画像
 
 <img width="400" height="auto" alt="1778545923612" src="https://github.com/user-attachments/assets/83aaa6de-a87b-4c86-ba2f-53f3ec5a43ec" />
