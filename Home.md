@@ -32,6 +32,7 @@ DOUT/SCK信号用ダンピング抵抗(R1~R15)は 10～100Ω程度を推奨、�
 外部電源(DC IN)を使用しない場合は、J25,D1は不要。  
 通電確認用のLEDも不要の場合、R70,D8も不要。  
 [LEDが眩しければ計算の後、抵抗を交換して](https://akizukidenshi.com/catalog/pages/led-r-calc.aspx)電流を調整    
+コンデンサC1/C42をみだりに大きい容量のものを使用すると、USBデバイスとして認識しなくなります。  
 
 <img width="auto" alt="1778545923632" src="https://github.com/user-attachments/assets/9e977b46-ebe0-46a2-a8fb-015fe51a71b2" />
 
