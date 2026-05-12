@@ -13,17 +13,17 @@ VDDとA3の方向に注意し、親基板に合わせて設置。接続部をグ
 ## HX711 モジュール
 DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推奨、抵抗なしでジャンパしてもOK
 
-<img width="400" height="auto" alt="1778544307694" src="https://github.com/user-attachments/assets/f159a8f9-c49e-4e5b-bfff-9d8278a7c283" />
-<img width="400" height="auto" alt="1778544307713" src="https://github.com/user-attachments/assets/3cbfd29c-cabe-4113-bb77-dc2ababc057f" />
-<img width="400" height="auto" alt="1778544307733" src="https://github.com/user-attachments/assets/2f6128b2-7cbe-4e94-a89b-60f17f022813" />
+<img width="320" height="auto" alt="1778544307694" src="https://github.com/user-attachments/assets/f159a8f9-c49e-4e5b-bfff-9d8278a7c283" />
+<img width="320" height="auto" alt="1778544307713" src="https://github.com/user-attachments/assets/3cbfd29c-cabe-4113-bb77-dc2ababc057f" />
+<img width="320" height="auto" alt="1778544307733" src="https://github.com/user-attachments/assets/2f6128b2-7cbe-4e94-a89b-60f17f022813" />
 
 ## GP8403 モジュール
 基板とM3ネジで固定し付属のケーブルで基板と接続、接続部をグルーガンで止めるとなお良い。  
 左から順に、I2Cのアドレスを0x58(↓↓↓/000),0x59(↓↓↑/001),0x5A(↓↑↓/010),0x5B(↓↑↑/011)に設定する。  
 
-<img width="400" height="auto" alt="1778545355830" src="https://github.com/user-attachments/assets/851db676-1c3d-42e2-a793-e08d9b761ebf" />
-<img width="400" height="auto" alt="1778545355848" src="https://github.com/user-attachments/assets/32f1dba9-ad1a-4684-86ac-0e0b27ee0d2c" />
-<img width="400" height="auto" alt="1778545083867" src="https://github.com/user-attachments/assets/b457e31a-3a6e-4e10-a347-bbfcbbd48aa0" />
+<img width="320" height="auto" alt="1778545355830" src="https://github.com/user-attachments/assets/851db676-1c3d-42e2-a793-e08d9b761ebf" />
+<img width="320" height="auto" alt="1778545355848" src="https://github.com/user-attachments/assets/32f1dba9-ad1a-4684-86ac-0e0b27ee0d2c" />
+<img width="320" height="auto" alt="1778545083867" src="https://github.com/user-attachments/assets/b457e31a-3a6e-4e10-a347-bbfcbbd48aa0" />
 
 ## Arduino Nano R4 周辺
 外部電源(DC IN)を使用しない場合は、J25,D1は不要。  
@@ -34,5 +34,5 @@ DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推�
 
 ## その他参考画像
 
-<img width="600" height="auto" alt="1778545923612" src="https://github.com/user-attachments/assets/83aaa6de-a87b-4c86-ba2f-53f3ec5a43ec" />
-<img width="600" height="auto" alt="1778545923596" src="https://github.com/user-attachments/assets/2f91a22b-281a-418b-b4df-12cee58b345f" />
+<img width="480" height="auto" alt="1778545923612" src="https://github.com/user-attachments/assets/83aaa6de-a87b-4c86-ba2f-53f3ec5a43ec" />
+<img width="480" height="auto" alt="1778545923596" src="https://github.com/user-attachments/assets/2f91a22b-281a-418b-b4df-12cee58b345f" />
