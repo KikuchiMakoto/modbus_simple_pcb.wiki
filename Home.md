@@ -11,7 +11,7 @@ VDDとA3の方向に注意し、親基板に合わせて設置。接続部をグ
 <img width="auto" alt="1778544307826" src="https://github.com/user-attachments/assets/c57d4bac-94bd-4b9c-bfd4-c5458345b992" />
 
 ## HX711 モジュール
-DOUT/SCKの信号用のダンピング抵抗(R1~R15)は 10～100Ω程度を推奨、抵抗なしでジャンパしてもOK
+DOUT/SCK信号用ダンピング抵抗(R1~R15)は 10～100Ω程度を推奨、抵抗なしでジャンパしてもOK
 
 <img width="280" height="auto" alt="1778544307694" src="https://github.com/user-attachments/assets/f159a8f9-c49e-4e5b-bfff-9d8278a7c283" />
 <img width="280" height="auto" alt="1778544307713" src="https://github.com/user-attachments/assets/3cbfd29c-cabe-4113-bb77-dc2ababc057f" />
