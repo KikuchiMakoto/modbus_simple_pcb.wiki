@@ -6,7 +6,7 @@
 <img width="auto" alt="1778544307862" src="https://github.com/user-attachments/assets/9181a96c-47a0-48e2-97e0-3be59d038d93" />
 
 ## 接続チャンネル番号想定
-<img width="1098" height="516" alt="board" src="https://github.com/user-attachments/assets/f7e97abf-37fc-4755-8dfe-520117ce6f75" />
+<img width="auto" alt="board" src="https://github.com/user-attachments/assets/f7e97abf-37fc-4755-8dfe-520117ce6f75" />
 
 
 ## ADS1115 モジュール
