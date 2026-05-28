@@ -73,3 +73,5 @@ LEDについては心配なら両極性LEDというのも売っています。�
 | Amazon / Aliexpress など | ADS1115 ([Amazon](https://www.amazon.co.jp/s?k=ADS1115)) | 2 |
 | SwitchScience / Digikeyなど | DFR0971 GP8403 ([SwitchScience](https://www.switch-science.com/products/8598)) | 4 |
 | **合計** | | **74** |
+---
+*Special Thanks: 佐藤 樹*
