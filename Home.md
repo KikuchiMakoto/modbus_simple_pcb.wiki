@@ -52,24 +52,24 @@ LEDについては心配なら両極性LEDというのも売っています。�
 # 最低限の購入物のBOM
 | 仕入先 | 品番 / ID | 個数 |
 |--------|-----------|-----:|
-| 秋月電子 | [[100167](https://akizukidenshi.com/catalog/g/g100167/)](https://akizukidenshi.com/catalog/g/g100167/) | 4 |
-| 秋月電子 | [[103216](https://akizukidenshi.com/catalog/g/g103216/)](https://akizukidenshi.com/catalog/g/g103216/) | 16 |
-| 秋月電子 | [[103786](https://akizukidenshi.com/catalog/g/g103786/)](https://akizukidenshi.com/catalog/g/g103786/) | 2 |
-| 秋月電子 | [[106568](https://akizukidenshi.com/catalog/g/g106568/)](https://akizukidenshi.com/catalog/g/g106568/) | 1 |
-| 秋月電子 | [[109862](https://akizukidenshi.com/catalog/g/g109862/)](https://akizukidenshi.com/catalog/g/g109862/) | 8 |
-| 秋月電子 | [[110102](https://akizukidenshi.com/catalog/g/g110102/)](https://akizukidenshi.com/catalog/g/g110102/) | 2 |
-| 秋月電子 | [[110272](https://akizukidenshi.com/catalog/g/g110272/)](https://akizukidenshi.com/catalog/g/g110272/) | 1 |
-| 秋月電子 | [[111577](https://akizukidenshi.com/catalog/g/g111577/)](https://akizukidenshi.com/catalog/g/g111577/) | 1 |
-| 秋月電子 | [[112986](https://akizukidenshi.com/catalog/g/g112986/)](https://akizukidenshi.com/catalog/g/g112986/) | 2 |
-| 秋月電子 | [[114217](https://akizukidenshi.com/catalog/g/g114217/)](https://akizukidenshi.com/catalog/g/g114217/) or [[114611](https://akizukidenshi.com/catalog/g/g114611/)](https://akizukidenshi.com/catalog/g/g114611/) | 8 |
-| 秋月電子 | [[114247](https://akizukidenshi.com/catalog/g/g114247/)](https://akizukidenshi.com/catalog/g/g114247/) | 2 |
-| 秋月電子 | [[116967](https://akizukidenshi.com/catalog/g/g116967/)](https://akizukidenshi.com/catalog/g/g116967/) | 1 |
-| 秋月電子 | [[117439](https://akizukidenshi.com/catalog/g/g117439/)](https://akizukidenshi.com/catalog/g/g117439/) | 1 |
-| 秋月電子 | [[117897](https://akizukidenshi.com/catalog/g/g117897/)](https://akizukidenshi.com/catalog/g/g117897/) | 2 |
-| 秋月電子 | [[144217](https://akizukidenshi.com/catalog/g/g144217/)](https://akizukidenshi.com/catalog/g/g144217/) | 1 |
-| 秋月電子 | [[414217](https://akizukidenshi.com/catalog/g/g414217/)](https://akizukidenshi.com/catalog/g/g414217/) | 1 |
-| 秋月電子 | [[131211](https://akizukidenshi.com/catalog/g/g131211/)](https://akizukidenshi.com/catalog/g/g131211/) | 1 |
-| 秋月電子 | [[112370](https://akizukidenshi.com/catalog/g/g112370/)](https://akizukidenshi.com/catalog/g/g112370/) | 8 |
-| Amazon/Aliexpressなど | ADS1115 | 2 |
-| DFRobot | DFR0971 GP8403モジュール (https://www.digikey.jp/ja/products/detail/dfrobot/DFR0971/18069239) | 4 |
-| **合計** | | **75** |
+| 秋月電子 | [100167](https://akizukidenshi.com/catalog/g/g100167/) | 4 |
+| 秋月電子 | [103216](https://akizukidenshi.com/catalog/g/g103216/) | 16 |
+| 秋月電子 | [103786](https://akizukidenshi.com/catalog/g/g103786/) | 2 |
+| 秋月電子 | [106568](https://akizukidenshi.com/catalog/g/g106568/) | 1 |
+| 秋月電子 | [109862](https://akizukidenshi.com/catalog/g/g109862/) | 8 |
+| 秋月電子 | [110102](https://akizukidenshi.com/catalog/g/g110102/) | 2 |
+| 秋月電子 | [110272](https://akizukidenshi.com/catalog/g/g110272/) | 1 |
+| 秋月電子 | [111577](https://akizukidenshi.com/catalog/g/g111577/) | 1 |
+| 秋月電子 | [112986](https://akizukidenshi.com/catalog/g/g112986/) | 2 |
+| 秋月電子 | [114217](https://akizukidenshi.com/catalog/g/g114217/) or [114611](https://akizukidenshi.com/catalog/g/g114611/) | 8 |
+| 秋月電子 | [114247](https://akizukidenshi.com/catalog/g/g114247/) | 2 |
+| 秋月電子 | [116967](https://akizukidenshi.com/catalog/g/g116967/) | 1 |
+| 秋月電子 | [117439](https://akizukidenshi.com/catalog/g/g117439/) | 1 |
+| 秋月電子 | [117897](https://akizukidenshi.com/catalog/g/g117897/) | 2 |
+| 秋月電子 | [144217](https://akizukidenshi.com/catalog/g/g144217/) | 1 |
+| 秋月電子 | [414217](https://akizukidenshi.com/catalog/g/g414217/) | 1 |
+| 秋月電子 | [131211](https://akizukidenshi.com/catalog/g/g131211/) | 1 |
+| 秋月電子 | [112370](https://akizukidenshi.com/catalog/g/g112370/) | 8 |
+| Amazon / Aliexpress など | ADS1115 ([Amazon](https://www.amazon.co.jp/s?k=ADS1115)) | 2 |
+| SwitchScience / Digikeyなど | DFR0971 GP8403 ([SwitchScience](https://www.switch-science.com/products/8598) | 4 |
+| **合計** | | **74** |
