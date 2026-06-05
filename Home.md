@@ -70,6 +70,6 @@ LEDについては心配なら両極性LEDというのも売っています。�
 | 秋月電子 | [131211](https://akizukidenshi.com/catalog/g/g131211/) | 1 |
 | Amazon / Aliexpress など | ADS1115 ([Amazon](https://www.amazon.co.jp/s?k=ADS1115)) | 2 |
 | SwitchScience / Digikeyなど | DFR0971 GP8403 ([SwitchScience](https://www.switch-science.com/products/8598)) | 4 |
-| **合計** | | **74** |
+| **合計** | | **72** |
 ---
 *Special Thanks: 佐藤 樹*
