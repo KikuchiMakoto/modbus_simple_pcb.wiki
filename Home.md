@@ -63,7 +63,6 @@ LEDについては心配なら両極性LEDというのも売っています。�
 | 秋月電子 | [112370](https://akizukidenshi.com/catalog/g/g112370/) | 8 |
 | 秋月電子 | [112986](https://akizukidenshi.com/catalog/g/g112986/) | 2 |
 | 秋月電子 | [114217](https://akizukidenshi.com/catalog/g/g114217/) or [114611](https://akizukidenshi.com/catalog/g/g114611/) | 8 |
-| 秋月電子 | [114247](https://akizukidenshi.com/catalog/g/g114247/) | 2 |
 | 秋月電子 | [116967](https://akizukidenshi.com/catalog/g/g116967/) | 1 |
 | 秋月電子 | [117439](https://akizukidenshi.com/catalog/g/g117439/) | 1 |
 | 秋月電子 | [117897](https://akizukidenshi.com/catalog/g/g117897/) | 2 |
