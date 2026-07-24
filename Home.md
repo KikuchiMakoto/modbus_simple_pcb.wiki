@@ -1,3 +1,7 @@
+# 組み立て参考用動画
+
+[![](https://img.youtube.com/vi/BN7xjCtqNVA/0.jpg)](https://youtu.be/BN7xjCtqNVA)
+
 # 組み立て参考用写真集
 
 ボードを組み立てる際の参考となる写真を設置しています。
